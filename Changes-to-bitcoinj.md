@@ -1,3 +1,11 @@
+```
+    ____        _       __  ______      _      _____
+   / __ \____  (_)___  / /_/ ____/___  (_)___ /_   /
+  / /_/ / __ \/ / __ \/ __/ /   / __ \/ / __ \_/  /
+ / ____/ /_/ / / / / / /_/ /___/ /_/ / / / / /   /
+/_/    \____/_/_/ /_/\__/\____/\____/_/_/ /_/___/ 
+```
+
 #Changes Made
 **The following is a list of changes made to bitcoinj to make it into pointcoinj:**    
 1. Changed the mining base subsidy from 50 BTC to 10 PTC (4/11/15)    
