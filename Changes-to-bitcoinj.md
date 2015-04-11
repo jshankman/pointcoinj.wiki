@@ -1,0 +1,10 @@
+#Changes Made
+**The following is a list of changes made to bitcoinj to make it into pointcoinj:**    
+1. Changed the mining base subsidy from 50 BTC to 10 PTC (4/11/15)    
+2. Changed the target timespan from 2 weeks to 4 hours (4/11/15)    
+3. Changed the target spacing to 10 minutes (4/11/15)    
+4. Set the magic number to 0xbaceface  instead of 0xd9b4bef9 (4/11/15)    
+#Changes to Make
+**The following is a list of changes left to make in order for the base bitcoinj to become compliant with the PointCoin protocol:**    
+1. Set the default port to 22228    
+2. Make all PointCoin addresses start with P
