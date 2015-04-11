@@ -15,5 +15,5 @@
 #Changes to Make
 **The following is a list of changes left to make in order for the base bitcoinj to become compliant with the PointCoin protocol:**    
 1. Set the default port to `22228`    
-2. Make all PointCoin addresses start with P
+2. Make all PointCoin addresses start with P    
 3. Change references from bitcoinj to pointcoinj
